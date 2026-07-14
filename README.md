@@ -1,0 +1,80 @@
+<div align="center">
+
+# Hi, I'm Pradeep Dahal 👋
+
+**Frontend Developer going Full-Stack** · React for 5+ years · now shipping backends too
+
+📍 Jhapa, Nepal &nbsp;·&nbsp; 🌐 [erpradeepdahal.com.np](https://erpradeepdahal.com.np)
+
+</div>
+
+---
+
+## 🧭 What I'm about
+
+I've spent five years building React frontends — and decided the best way to level up was to stop
+treating the backend as someone else's problem. So I'm crossing the stack the honest way: building
+APIs, writing real SQL, breaking things in Docker, and keeping receipts.
+
+```text
+frontend (5+ yrs) ──────────► full-stack (in progress, receipts below)
+```
+
+## 🛠️ Learning in public
+
+I built two interactive course platforms to teach myself backend development — each one is a
+working full-stack app whose grader runs my exercise code against real HTTP tests:
+
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| [**express-academy**](https://github.com/dhlpradip/express-academy) | 18-day Express.js bootcamp — auto-graded exercises in JS *and* TS, strict `tsc` gate, sequential day unlocking | Node · Express · TypeScript · React |
+| [**learn-fastapi**](https://github.com/dhlpradip/learn-fastapi) | 18-day FastAPI + databases bootcamp — raw SQL with an injection test, SQLAlchemy, transactions, MongoDB, Docker | Python · FastAPI · SQLite/SQL · React |
+
+The platforms themselves are the portfolio: child-process sandboxing, declarative HTTP test
+engines, JWT auth, caching patterns, and a compose file that boots Postgres + Redis.
+
+## 🧰 Tech I work with
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & Data** *(the current climb)*
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dhlpradip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhlpradip&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+</div>
+
+## 📌 Currently
+
+- 🔭 Working through my own backend curriculum — Express ✅ shipped, FastAPI in progress
+- 🌱 Next up: Prisma + PostgreSQL for real, then deploying the capstones
+- 💬 Happy to talk React, the frontend-to-backend jump, or Nepal's tech scene
+
+<div align="center">
+
+*The best way to learn the other side of the API is to build both sides yourself.*
+
+</div>
