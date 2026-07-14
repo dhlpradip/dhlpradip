@@ -35,6 +35,15 @@ working full-stack app whose grader runs my exercise code against real HTTP test
 The platforms themselves are the portfolio: child-process sandboxing, declarative HTTP test
 engines, JWT auth, caching patterns, and a compose file that boots Postgres + Redis.
 
+## 🤖 Tooling I built for the AI-assisted workflow
+
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| [**agent-kit**](https://github.com/dhlpradip/agent-kit) | A portable, tool- and provider-agnostic AI coding workflow. One `AGENTS.md` source of truth + reusable commands + invokable skills, with a stack-detecting installer that wires up Cursor, Claude Code, Copilot, Codex, Windsurf, Gemini, and Aider — same rules across every tool and model | Bash · AGENTS.md · Markdown |
+
+Built on the open [`AGENTS.md`](https://agents.md) standard so my conventions (React, Next.js,
+Express, FastAPI, agentic AI) follow me into any agent — no vendor lock-in, one command to set up.
+
 ## 🧰 Tech I work with
 
 **Frontend**
@@ -75,6 +84,7 @@ engines, JWT auth, caching patterns, and a compose file that boots Postgres + Re
 - 🔭 Working through my own backend curriculum — Express ✅ shipped, FastAPI in progress
 - 🎓 Pursuing an M.Sc. in Informatics and Intelligence Engineering (Tribhuvan University, IOE)
 - 🤖 Building AI-powered features at work — LLM integration is part of the day job now
+- 🧰 Maintaining [agent-kit](https://github.com/dhlpradip/agent-kit), my tool-agnostic AI coding workflow
 - 🌱 Next up: Prisma + PostgreSQL for real, then deploying the capstones
 - 💬 Happy to talk React, the frontend-to-backend jump, or Nepal's tech scene
 
