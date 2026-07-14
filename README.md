@@ -4,7 +4,7 @@
 
 **Frontend Developer going Full-Stack** · React for 5+ years · now shipping backends too
 
-📍 Jhapa, Nepal &nbsp;·&nbsp; 🌐 [erpradeepdahal.com.np](https://erpradeepdahal.com.np)
+📍 Kathmandu, Nepal &nbsp;·&nbsp; 🌐 [erpradeepdahal.com.np](https://erpradeepdahal.com.np)
 
 </div>
 
