@@ -24,16 +24,18 @@ frontend (5+ yrs) ──────────► full-stack (in progress, rec
 
 ## 🛠️ Learning in public  
 
-I built two interactive course platforms to teach myself backend development — each one is a
-working full-stack app whose grader runs my exercise code against real HTTP tests:
+I built three interactive course platforms to teach myself backend and AI development — each
+one is a working full-stack app whose grader runs my exercise code against real tests:
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
 | [**express-academy**](https://github.com/dhlpradip/express-academy) | 18-day Express.js bootcamp — auto-graded exercises in JS *and* TS, strict `tsc` gate, sequential day unlocking | Node · Express · TypeScript · React |
 | [**learn-fastapi**](https://github.com/dhlpradip/learn-fastapi) | 18-day FastAPI + databases bootcamp — raw SQL with an injection test, SQLAlchemy, transactions, MongoDB, Docker | Python · FastAPI · SQLite/SQL · React |
+| [**learn-agentic-ai**](https://github.com/dhlpradip/learn-agentic-ai) | 8-day agentic AI in Python — tool-calling loops, structured output, MCP, RAG with injection defense, evals, an SSE agent capstone; graded against a deterministic offline fake-LLM lab (free, no API keys) | Python · FastAPI · React |
 
-The platforms themselves are the portfolio: child-process sandboxing, declarative HTTP test
-engines, JWT auth, caching patterns, and a compose file that boots Postgres + Redis.
+The platforms themselves are the portfolio: child-process sandboxing, declarative test
+engines, JWT auth, caching patterns, a fake-LLM SDK, and a compose file that boots
+Postgres + Redis.
 
 ## 🤖 Tooling I built for the AI-assisted workflow
 
@@ -81,7 +83,7 @@ Express, FastAPI, agentic AI) follow me into any agent — no vendor lock-in, on
 
 ## 📌 Currently
 
-- 🔭 Working through my own backend curriculum — Express ✅ shipped, FastAPI in progress
+- 🔭 Working through my own curriculum — Express ✅ shipped, FastAPI in progress, agentic AI course just landed
 - 🎓 Pursuing an M.Sc. in Informatics and Intelligence Engineering (Tribhuvan University, IOE)
 - 🤖 Building AI-powered features at work — LLM integration is part of the day job now
 - 🧰 Maintaining [agent-kit](https://github.com/dhlpradip/agent-kit), my tool-agnostic AI coding workflow
