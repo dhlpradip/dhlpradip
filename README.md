@@ -22,7 +22,7 @@ APIs, writing real SQL, breaking things in Docker, and keeping receipts.
 frontend (5+ yrs) ──────────► full-stack (in progress, receipts below)
 ```
 
-## 🛠️ Learning in public
+## 🛠️ Learning in public  
 
 I built two interactive course platforms to teach myself backend development — each one is a
 working full-stack app whose grader runs my exercise code against real HTTP tests:
