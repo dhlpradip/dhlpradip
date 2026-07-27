@@ -32,6 +32,7 @@ one is a working full-stack app whose grader runs my exercise code against real 
 | [**express-academy**](https://github.com/dhlpradip/express-academy) | 18-day Express.js bootcamp — auto-graded exercises in JS *and* TS, strict `tsc` gate, sequential day unlocking | Node · Express · TypeScript · React |
 | [**learn-fastapi**](https://github.com/dhlpradip/learn-fastapi) | 18-day FastAPI + databases bootcamp — raw SQL with an injection test, SQLAlchemy, transactions, MongoDB, Docker | Python · FastAPI · SQLite/SQL · React |
 | [**learn-agentic-ai**](https://github.com/dhlpradip/learn-agentic-ai) | 8-day agentic AI in Python — tool-calling loops, structured output, MCP, RAG with injection defense, evals, an SSE agent capstone; graded against a deterministic offline fake-LLM lab (free, no API keys) | Python · FastAPI · React |
+| [**learn-nestjs**](https://github.com/dhlpradip/learn-nestjs) | 18-day NestJS bootcamp — decorators, modules, providers, guards, pipes, interceptors, TypeORM, JWT auth; auto-graded via child-process sandbox with `tsc`-compiled decorator metadata | NestJS · TypeScript · React |
 
 The platforms themselves are the portfolio: child-process sandboxing, declarative test
 engines, JWT auth, caching patterns, a fake-LLM SDK, and a compose file that boots
@@ -64,6 +65,7 @@ Express, FastAPI, agentic AI) follow me into any agent — no vendor lock-in, on
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -83,7 +85,7 @@ Express, FastAPI, agentic AI) follow me into any agent — no vendor lock-in, on
 
 ## 📌 Currently
 
-- 🔭 Working through my own curriculum — Express ✅ shipped, FastAPI in progress, agentic AI course just landed
+- 🔭 Working through my own curriculum — Express ✅ shipped, FastAPI ✅ shipped, agentic AI course landed, NestJS just shipped
 - 🎓 Pursuing an M.Sc. in Informatics and Intelligence Engineering (Tribhuvan University, IOE)
 - 🤖 Building AI-powered features at work — LLM integration is part of the day job now
 - 🧰 Maintaining [agent-kit](https://github.com/dhlpradip/agent-kit), my tool-agnostic AI coding workflow
